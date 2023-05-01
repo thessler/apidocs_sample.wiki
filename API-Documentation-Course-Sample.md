@@ -32,4 +32,5 @@ What you can do with this API:
 
 ### Create a Customer
 End-point for this operation is:
+
 `POST` `{{baseUrl}}/v1/customers`
