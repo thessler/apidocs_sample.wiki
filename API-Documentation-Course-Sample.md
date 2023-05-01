@@ -1,6 +1,6 @@
 This is where you would begin creating your API technical writing documentation samples.
 
-#Sample API Documentation
+# Sample API Documentation
 ## Introduction
   -> What it is about? What can they use it to accomplish?
 
@@ -15,8 +15,6 @@ This API supports the following types of authentication:
   If you need to authenticate via bearer auth (e.g., for a cross-origin request), 
 use -H 
 "Authorization: Bearer sk_test_51N2yayENr4o6vP316b7Tg1BA1aKoAwr57ckVi79emNzBfcocATKYd90z59XIpST643aY70WG7awczFCLTyrhDCa000N0Wy57Se" 
-instead of -u 
-sk_test_51N2yayENr4o6vP316b7Tg1BA1aKoAwr57ckVi79emNzBfcocATKYd90z59XIpST643aY70WG7awczFCLTyrhDCa000N0Wy57Se.
 
 All API requests must be made over [HTTPS](http://en.wikipedia.org/wiki/HTTP_Secure). Calls made over plain HTTP will fail. API requests without authentication will also fail.
 
@@ -42,43 +40,82 @@ Responses return standard code.
 
 Response Code `200: OK`
 
-`   {
+ 
+ {
+
        "id": "cus_Nod0xfddKaPqAS",
+
        "object": "customer",
-    "address": {
+
+       "address": {
+
         "city": "Albany",
+
         "country": "US",
+
         "line1": "123 Any Street",
+
         "line2": null,
-        "postal_code": "<12345>",
+
+        "postal_code": "12345",
+
         "state": "NY"
-    },
+
+   },
+
     "balance": 0,
+
     "created": 1682959105,
+
     "currency": null,
+
     "default_source": null,
+
     "delinquent": false,
+
     "description": null,
+
     "discount": null,
+
     "email": "jon@example.com",
+
     "invoice_prefix": "13A7CDC4",
+
     "invoice_settings": {
+
         "custom_fields": null,
+
         "default_payment_method": null,
+
         "footer": null,
+
         "rendering_options": null
-    },
+
+ 
+   },
+
+
     "livemode": false,
+
     "metadata": {},
+
     "name": "Jon Doe",
+
     "next_invoice_sequence": 1,
+
     "phone": "+12125551212",
+
     "preferred_locales": [],
+
     "shipping": null,
+
     "tax_exempt": "none",
+
     "test_clock": null
+
+
 }
-`
+
 ### Parameters
 Create a table listing each item.
 
