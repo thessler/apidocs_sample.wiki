@@ -30,3 +30,6 @@ What you can do with this API:
  - Send payments.
  - Request a refund.
 
+### Create a Customer
+End-point for this operation is:
+`POST` `{{baseUrl}}/v1/customers`
