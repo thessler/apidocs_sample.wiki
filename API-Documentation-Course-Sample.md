@@ -26,6 +26,7 @@ Describe the response.
 
 ## Functionality
 What you can do with this API:
+ - Create a Customer
  - Check account balance.
  - Send payments.
  - Request a refund.
