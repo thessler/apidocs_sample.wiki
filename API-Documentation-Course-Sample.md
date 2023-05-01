@@ -35,3 +35,50 @@ What you can do with this API:
 End-point for this operation is:
 
 `POST` `{{baseUrl}}/v1/customers`
+
+Request
+
+Responses return standard code.
+
+Response Code `200: OK`
+
+`   {
+       "id": "cus_Nod0xfddKaPqAS",
+       "object": "customer",
+    "address": {
+        "city": "Albany",
+        "country": "US",
+        "line1": "123 Any Street",
+        "line2": null,
+        "postal_code": "<12345>",
+        "state": "NY"
+    },
+    "balance": 0,
+    "created": 1682959105,
+    "currency": null,
+    "default_source": null,
+    "delinquent": false,
+    "description": null,
+    "discount": null,
+    "email": "jon@example.com",
+    "invoice_prefix": "13A7CDC4",
+    "invoice_settings": {
+        "custom_fields": null,
+        "default_payment_method": null,
+        "footer": null,
+        "rendering_options": null
+    },
+    "livemode": false,
+    "metadata": {},
+    "name": "Jon Doe",
+    "next_invoice_sequence": 1,
+    "phone": "+12125551212",
+    "preferred_locales": [],
+    "shipping": null,
+    "tax_exempt": "none",
+    "test_clock": null
+}
+`
+### Parameters
+Create a table listing each item.
+
