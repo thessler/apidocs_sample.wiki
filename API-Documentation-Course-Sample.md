@@ -41,7 +41,7 @@ Responses return standard code.
 Response Code `200: OK`
 
  
- {
+     {
 
        "id": "cus_Nod0xfddKaPqAS",
 
@@ -49,72 +49,64 @@ Response Code `200: OK`
 
        "address": {
 
-        "city": "Albany",
+          "city": "Albany",
 
-        "country": "US",
+          "country": "US",
 
-        "line1": "123 Any Street",
+          "line1": "123 Any Street",
 
-        "line2": null,
+          "line2": null,
 
-        "postal_code": "12345",
+          "postal_code": "12345",
 
-        "state": "NY"
+          "state": "NY"   },
 
-   },
+       "balance": 0,
 
-    "balance": 0,
+       "created": 1682959105,
 
-    "created": 1682959105,
+       "currency": null,
 
-    "currency": null,
+       "default_source": null,
 
-    "default_source": null,
+       "delinquent": false,
 
-    "delinquent": false,
+       "description": null,
 
-    "description": null,
+       "discount": null,
 
-    "discount": null,
+       "email": "jon@example.com",
 
-    "email": "jon@example.com",
+       "invoice_prefix": "13A7CDC4",
 
-    "invoice_prefix": "13A7CDC4",
+       "invoice_settings": {
 
-    "invoice_settings": {
+          "custom_fields": null,
 
-        "custom_fields": null,
+          "default_payment_method": null,
 
-        "default_payment_method": null,
+          "footer": null,
 
-        "footer": null,
+          "rendering_options": null    },
 
-        "rendering_options": null
+       "livemode": false,
 
- 
-   },
+       "metadata": {},
 
+       "name": "Jon Doe",
 
-    "livemode": false,
+       "next_invoice_sequence": 1,
 
-    "metadata": {},
+       "phone": "+12125551212",
 
-    "name": "Jon Doe",
+       "preferred_locales": [],
 
-    "next_invoice_sequence": 1,
+       "shipping": null,
 
-    "phone": "+12125551212",
+       "tax_exempt": "none",
 
-    "preferred_locales": [],
+       "test_clock": null  }
 
-    "shipping": null,
-
-    "tax_exempt": "none",
-
-    "test_clock": null
-
-
-}
 
 ### Parameters
 Create a table listing each item.
