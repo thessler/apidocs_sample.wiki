@@ -34,80 +34,128 @@ End-point for this operation is:
 
 `POST` `{{baseUrl}}/v1/customers`
 
-Request
 
-Responses return standard code.
+#### HEADERS
 
-Response Code `200: OK`
+**access_key***
+string
+Unique access key provided by Rapyd for each authorized user.
 
- 
-     {
+**Content-Type***
+string
+Indicates that the data appears in JSON format.
 
-       "id": "cus_Nod0xfddKaPqAS",
+**salt***
+string
+Salt for the request signature.
 
-       "object": "customer",
+**signature***
+string
+Signature calculated for each request individually. See [Request Signatures](https://docs.rapyd.net/build-with-rapyd/reference/customer#request-signatures).
 
-       "address": {
+**timestamp***
+string
+Timestamp for the request, in [Unix time](https://docs.rapyd.net/build-with-rapyd/reference-link/glossary).
+#### Body Parameters
 
-          "city": "Albany",
+**Parameters**
+**address**
+optional dictionary
+The customer’s address.
 
-          "country": "US",
+description
+optional
+An arbitrary string that you can attach to a customer object. It is displayed alongside the customer in the dashboard.
 
-          "line1": "123 Any Street",
+email
+optional
+Customer’s email address. It’s displayed alongside the customer in your dashboard and can be useful for searching and tracking. This may be up to 512 characters.
 
-          "line2": null,
+metadata
+optional dictionary
+Set of [key-value pairs](https://stripe.com/docs/api/metadata) that you can attach to an object. This can be useful for storing additional information about the object in a structured format. Individual keys can be unset by posting an empty value to them. All keys can be unset by posting an empty value to metadata.
 
-          "postal_code": "12345",
+name
+optional
+The customer’s full name or business name.
 
-          "state": "NY"   },
+payment_method
+optional
+The ID of the PaymentMethod to attach to the customer.
 
-       "balance": 0,
-
-       "created": 1682959105,
-
-       "currency": null,
-
-       "default_source": null,
-
-       "delinquent": false,
-
-       "description": null,
-
-       "discount": null,
-
-       "email": "jon@example.com",
-
-       "invoice_prefix": "13A7CDC4",
-
-       "invoice_settings": {
-
-          "custom_fields": null,
-
-          "default_payment_method": null,
-
-          "footer": null,
-
-          "rendering_options": null    },
-
-       "livemode": false,
-
-       "metadata": {},
-
-       "name": "Jon Doe",
-
-       "next_invoice_sequence": 1,
-
-       "phone": "+12125551212",
-
-       "preferred_locales": [],
-
-       "shipping": null,
-
-       "tax_exempt": "none",
-
-       "test_clock": null  }
+phone
+optional
+The customer’s phone number.
 
 
-### Parameters
-Create a table listing each item.
+
+#### Request
+
+`var settings = {`
+  `"url": "https://api.stripe.com//v1/customers",`
+  `"method": "POST",`
+  `"timeout": 0,`
+  `"headers": {`
+    `"Content-Type": "application/x-www-form-urlencoded",`
+    `"Authorization": "Bearer sk_test_51N2yayENr4o6vP316b7Tg1BA1aKoAwr57ckVi79emNzBfcocATKYd90z59XIpST643aY70WG7awczFCLTyrhDCa000N0Wy57Se"`
+  `},`
+  `"data": {`
+    `"address[city]": "Albany",`
+    `"address[country]": "US",`
+    `"address[line1]": "123 Any Street",`
+    `"address[postal_code]": "12345",`
+    `"address[state]": "NY",`
+    `"balance": "500",`
+    `"email": "janedoe@example.com",`
+    `"name": "Jane Doe",`
+    `"phone": "+12125551212"`
+  `}`
+`};`
+
+`$.ajax(settings).done(function (response) {`
+  `console.log(response);`
+`});`
+
+
+
+
+#### Response
+
+`{`
+    `"id": "cus_NsI6sOixXKwhyJ",`
+    `"object": "customer",`
+    `"address": {`
+        `"city": "Albany",`
+        `"country": "US",`
+        `"line1": "123 Any Street",`
+        `"line2": null,`
+        `"postal_code": "12345",`
+        `"state": "NY"`
+    `},`
+    `"balance": 500,`
+    `"created": 1683803908,`
+    `"currency": "usd",`
+    `"default_source": null,`
+    `"delinquent": false,`
+    `"description": null,`
+    `"discount": null,`
+    `"email": "janedoe@example.com",`
+    `"invoice_prefix": "9AF24BA2",`
+    `"invoice_settings": {`
+        `"custom_fields": null,`
+        `"default_payment_method": null,`
+        `"footer": null,`
+        `"rendering_options": null`
+    `},`
+    `"livemode": false,`
+    `"metadata": {},`
+    `"name": "Jane Doe",`
+    `"next_invoice_sequence": 1,`
+    `"phone": "+12125551212",`
+    `"preferred_locales": [],`
+    `"shipping": null,`
+    `"tax_exempt": "none",`
+    `"test_clock": null`
+`}`
+
 
