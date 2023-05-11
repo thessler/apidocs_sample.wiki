@@ -58,14 +58,11 @@ string
 Timestamp for the request, in [Unix time](https://docs.rapyd.net/build-with-rapyd/reference-link/glossary).
 #### Body Parameters
 
-**Parameters**
-**address**
-optional dictionary
-The customer’s address.
-
-description
-optional
-An arbitrary string that you can attach to a customer object. It is displayed alongside the customer in the dashboard.
+**Body Parameters**
+| Field   |   Type   |   Description   |
+|---------|----------|-----------------|
+|**address** | string | _Optional_. The customer’s address.|
+|**description | string | _Optional_. An arbitrary string that you can attach to a customer object. It is displayed alongside the customer in the dashboard. |
 
 email
 optional
