@@ -5,7 +5,7 @@ This is an example of the components of API documentation and is based on Stripe
 ## How to Connect to the API
 To learn more about how APIs work, open a [free trial account](https://dashboard.stripe.com/register) with Stripe and utilize their test mode.
 
-To connect to the API, use this base URL: [https://](https://api.stripe.com//v1/)
+To connect to the API, use this base URL: https://api.stripe.com/v1/
 
 ## How to Authenticate the API
 1. Log in to your account.
